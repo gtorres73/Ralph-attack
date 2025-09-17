@@ -1,0 +1,22 @@
+.panel {
+    display: flex;
+    margin-top: 1rem;
+    align-items: center;
+    justify-items: center;
+    justify-content: center;
+    
+}
+
+.square {
+    height: 150px;
+    border: 1px solid red;
+    width: 150px;
+    background-color: #20b2aa;
+}
+
+.enemy {
+    background-image: url('../images/ralph.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
